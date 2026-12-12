@@ -7,8 +7,8 @@ Packages of typed tools for the Quant-Agent-OS platform, with contract tests. Th
 [quant-agent-os](https://github.com/yuxuzi/quant-agent-os), at commit `45e8ccb02d7b8124bba0bf2dc096b46b0cd321fa`.
 
 ```bash
-uvx pytemplate-uv@latest list-profiles -h yuxuzi/quant-agent-tool@v1.1.3
-uvx pytemplate-uv@latest create my-project -h yuxuzi/quant-agent-tool@v1.1.3 -p agent-tool -y
+uvx pytemplate-uv@latest list-profiles -h yuxuzi/quant-agent-tool@v1.1.6
+uvx pytemplate-uv@latest create my-project -h yuxuzi/quant-agent-tool@v1.1.6 -p agent-tool -y
 ```
 
 `-h` (pytemplate-uv 3.5 or later) reads the commit and digest the hub checked for this tag, and refuses the pack if anything changed.
