@@ -4,11 +4,11 @@ Packages of typed tools for the Quant-Agent-OS platform, with contract tests. Th
 
 **This repository is a generated mirror, so please don't send changes here.** The source is
 `src/quant_app_factory/packs/agent-tool` in
-[quant-agent-os](https://github.com/yuxuzi/quant-agent-os), at commit `6164d0fe6747e77f33af4162cb9b23e6d847cdaf`.
+[quant-agent-os](https://github.com/yuxuzi/quant-agent-os), at commit `a7720837cbf9b26974c9c7e70ad21ead5878acf0`.
 
 ```bash
-uvx pytemplate-uv@latest list-profiles -h yuxuzi/quant-agent-tool@v2.0.0
-uvx pytemplate-uv@latest create my-project -h yuxuzi/quant-agent-tool@v2.0.0 -p agent-tool -y
+uvx pytemplate-uv@latest list-profiles -h yuxuzi/quant-agent-tool@v2.0.1
+uvx pytemplate-uv@latest create my-project -h yuxuzi/quant-agent-tool@v2.0.1 -p agent-tool -y
 ```
 
 `-h` (pytemplate-uv 3.5 or later) reads the commit and digest the hub checked for this tag, and refuses the pack if anything changed.
